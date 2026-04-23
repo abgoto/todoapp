@@ -64,7 +64,7 @@ export default function Home() {
       {/* Header */}
       <div className="w-full max-w-md mb-10">
         <h1 className="text-3xl font-bold tracking-tight text-stone-800">
-          やること
+          Todo
         </h1>
         {mounted && todos.length > 0 && (
           <p className="mt-1 text-sm text-stone-400">
